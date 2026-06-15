@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redesign Existing Projects"
+  short_description: "Upgrade existing apps and sites"
+  default_prompt: "Use $redesign-existing-projects to audit this existing UI and upgrade it without changing the stack."
